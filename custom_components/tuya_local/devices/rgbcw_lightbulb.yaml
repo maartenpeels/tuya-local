@@ -62,6 +62,10 @@ products:
     model_id: E157
   - id: keytfesxxsqewnqy
     manufacturer: Daybetter
+  - id: glgydepdcccgt3yb
+    manufacturer: Eregou
+    model: LED ceiling light
+    model_id: LEG003YX
 entities:
   - entity: light
     dps:
